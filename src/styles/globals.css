@@ -1,0 +1,70 @@
+/* src/styles/globals.css */
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --aura-bg: #0A0C10;
+  --aura-surface: #111318;
+  --aura-border: #1E2229;
+  --aura-accent: #00D4AA;
+  --aura-text: #E2E8F0;
+  --aura-muted: #64748B;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  background-color: var(--aura-bg);
+  color: var(--aura-text);
+  font-family: 'DM Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--aura-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--aura-border);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--aura-muted);
+}
+
+/* Table sticky header shadow */
+thead.sticky tr {
+  box-shadow: 0 1px 0 0 var(--aura-border);
+}
+
+/* Number input arrows removal */
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+}
+
+input[type=number] {
+  -moz-appearance: textfield;
+}
+
+/* Selection color */
+::selection {
+  background: rgba(0, 212, 170, 0.25);
+  color: var(--aura-text);
+}
